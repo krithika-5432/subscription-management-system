@@ -1,4 +1,4 @@
-# subscription-management-system
+# Subscription Management System
 Manages the full subscription lifecycle for a B2B SaaS business: customers, quotations, subscriptions, recurring invoices, payments, renewals and financial reporting. It has one internal application for Admin and Sales, Operations and Finance staff, and a separate customer portal.
 
 **Stack:** React, TypeScript, Vite, Tailwind CSS, Express, PostgreSQL , JWT, bcrypt, Nodemailer, PDFKit.
